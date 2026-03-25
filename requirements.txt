@@ -1,0 +1,31 @@
+# Core dependencies
+numpy>=1.20.0
+opencv-python>=4.5.0
+Pillow>=8.0.0
+
+# PyTorch (install separately based on your CUDA version)
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# YOLOv8-Pose (recommended for faster skeleton extraction)
+ultralytics>=8.0.0
+
+# OpenMMLab packages - Updated for 1.x versions
+mmengine>=0.7.0
+mmcv>=2.0.0
+mmdet>=3.0.0
+mmpose>=1.1.0
+mmaction2>=1.0.0
+
+# Utilities
+scipy>=1.7.0
+scikit-learn>=0.24.0
+tqdm>=4.60.0
+
+# Visualization
+matplotlib>=3.3.0
+
+# Web interface
+gradio>=4.0.0
+
+# Optional: For better performance
+# decord>=0.6.0  # Faster video decoding

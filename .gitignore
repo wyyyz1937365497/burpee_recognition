@@ -1,0 +1,6 @@
+*.mp4
+.claude/
+.code/
+ouput/
+input/
+checkpoints/
